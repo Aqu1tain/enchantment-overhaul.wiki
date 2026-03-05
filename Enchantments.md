@@ -1,4 +1,4 @@
-# Complete Enchantment List (35)
+# Complete Enchantment List (32)
 
 ## Vanilla Enchantments Kept (23)
 
@@ -32,7 +32,7 @@
 | Lunge | III | Spear | Propel player forward during jab, costs saturation |
 | Mending | I (3 slots) | Any | XP repairs item instead of filling bar |
 
-## New Enchantments (12)
+## New Enchantments (9)
 
 | Enchantment | Max | Item | Effect |
 |---|---|---|---|
@@ -42,10 +42,7 @@
 | Buoyancy | I | Boots | Float on water surface |
 | Venom | II | Sword/Spear | Apply Poison I for 4/6 seconds |
 | Magnetic | III | Pick/Shovel/Hoe | Drops teleported within 3/5/8 blocks |
-| Molten | I | Pickaxe | Mined blocks auto-smelt, disabled while sneaking |
-| Reach | III | Any tool | +1 block interaction range per level |
 | Homing | I | Crossbow | Bolts slightly track nearest entity |
-| Soulbound | I | Any | Stays in inventory on death, exclusive with Mending |
 | Curse of Fragility | I | Any | Double durability damage → +1 slot |
 | Curse of Hunger | I | Armor | 30% faster hunger → +1 slot |
 
@@ -99,63 +96,54 @@
 | Feather Falling | Feather |
 | Quick Charge | String |
 | Mending | Amethyst Shard |
-| Veil | Phantom Membrane |
-| Last Stand | Echo Shard |
-| Step-Up | Slime Ball |
-| Buoyancy | Kelp |
+| Veil | Fermented Spider Eye |
+| Last Stand | Golden Apple |
+| Step-Up | Rabbit Foot |
+| Buoyancy | Lily Pad |
 | Venom | Spider Eye |
-| Magnetic | Iron Nugget |
-| Molten | Magma Cream |
-| Reach | Ender Pearl |
+| Magnetic | Compass |
 | Homing | Eye of Ender |
-| Soulbound | Totem of Undying |
-| Curse of Fragility | Prismarine Shard |
+| Curse of Fragility | Glass Pane |
 | Curse of Hunger | Rotten Flesh |
 | Curse of Binding | Chain |
 | Curse of Vanishing | Phantom Membrane |
 
 ## Book Sources by Structure
 
-| Enchantment | Structure |
+Harder structures yield stronger enchantments. Drop chance scales with difficulty.
+
+### Easy (15% per chest)
+
+| Structure | Enchantments |
 |---|---|
-| Fire Aspect | Nether Fortress |
-| Flame | Nether Fortress |
-| Channeling | Desert Temple |
-| Frost Walker | Igloo |
-| Thorns | Jungle Temple |
-| Fortune | Mineshaft |
-| Looting | Pillager Outpost |
-| Silk Touch | Mineshaft |
-| Luck of the Sea | Shipwreck |
-| Infinity | Stronghold |
-| Depth Strider | Ocean Ruins |
-| Soul Speed | Bastion Remnant |
-| Swift Sneak | Ancient City |
-| Riptide | Ocean Monument |
-| Loyalty | Shipwreck |
-| Multishot | Pillager Outpost |
-| Piercing | Pillager Outpost |
-| Wind Burst | Trial Chambers |
-| Respiration | Ocean Ruins |
-| Aqua Affinity | Ocean Ruins |
-| Sweeping Edge | Woodland Mansion |
-| Breach | Trial Chambers |
-| Knockback | Woodland Mansion |
-| Lunge | Trial Chambers |
-| Feather Falling | Village |
-| Quick Charge | Pillager Outpost |
-| Mending | End City |
-| Veil | Ancient City |
-| Last Stand | Trial Chambers |
-| Step-Up | Village (Rare) |
-| Buoyancy | Shipwreck |
-| Venom | Nether Fortress |
-| Magnetic | Mineshaft |
-| Molten | Nether Fortress |
-| Reach | End City |
-| Homing | Pillager Outpost |
-| Soulbound | Stronghold |
-| Curse of Fragility | Desert Temple |
-| Curse of Hunger | Woodland Mansion |
-| Curse of Binding | Ancient City |
-| Curse of Vanishing | Jungle Temple |
+| Village | Feather Falling, Step-Up, Knockback |
+| Igloo | Frost Walker |
+| Shipwreck | Luck of the Sea, Buoyancy, Lure |
+
+### Medium (25% per chest)
+
+| Structure | Enchantments |
+|---|---|
+| Desert Temple | Channeling, Curse of Fragility |
+| Jungle Temple | Thorns, Curse of Vanishing |
+| Ocean Ruins | Depth Strider, Aqua Affinity, Respiration |
+| Mineshaft | Silk Touch, Magnetic |
+| Pillager Outpost | Multishot, Piercing, Quick Charge, Homing |
+
+### Hard (35% per chest)
+
+| Structure | Enchantments |
+|---|---|
+| Buried Treasure | Riptide, Loyalty |
+| Nether Fortress | Fire Aspect, Flame, Venom |
+| Woodland Mansion | Sweeping Edge, Looting, Curse of Hunger |
+| Bastion Remnant | Soul Speed |
+| Stronghold | Infinity, Fortune |
+
+### Endgame (50% per chest)
+
+| Structure | Enchantments |
+|---|---|
+| Ancient City | Veil, Swift Sneak, Curse of Binding |
+| Trial Chambers | Wind Burst, Breach, Lunge, Last Stand |
+| End City | Mending |
