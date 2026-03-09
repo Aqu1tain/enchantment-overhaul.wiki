@@ -14,3 +14,4 @@ This mod separates vanilla enchanting into three distinct systems, making each d
 
 - [[Enchantments]] — full list of 33 enchantments, reagents, and book sources
 - [[Anvil and Loot]] — anvil rework, loot distribution, bait system, XP economy
+- [[Advancements]] — 6 custom advancements integrated into vanilla tabs

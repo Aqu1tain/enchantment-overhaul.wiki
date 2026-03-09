@@ -6,3 +6,4 @@
 **Reference**
 - [[Enchantments]]
 - [[Anvil and Loot]]
+- [[Advancements]]

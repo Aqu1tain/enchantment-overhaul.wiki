@@ -6,10 +6,19 @@ Templates found in structures determine the upgrade type. The material in the se
 
 | Template | Replaces | Effect | Sources |
 |---|---|---|---|
-| Honing | Sharpness, Power, Density | Weapon damage | Weaponsmiths, Pillager Outposts, Strongholds |
-| Warding | Protection | General damage reduction | Armorer houses, Bastions |
-| Tempering | Unbreaking | Durability | Toolsmiths, Mineshafts |
-| Grinding | Efficiency | Mining/tool speed | Mineshafts, Trial Chambers |
+| Honing | Sharpness, Power, Density | Weapon damage | Weaponsmith, Pillager Outpost, Stronghold Library, Dungeon |
+| Warding | Protection | Damage reduction (invisible EPF) | Armorer, Bastion Treasure, Buried Treasure, Jungle Temple |
+| Tempering | Unbreaking | Durability | Toolsmith, Mineshaft, Desert Pyramid, Shipwreck |
+| Grinding | Efficiency | Mining/tool speed | Mineshaft, Dungeon, Desert Pyramid, Ruined Portal, Trial Chambers |
+
+Templates can be duplicated: 7 Copper Ingots + 1 unique material in a crafting table.
+
+| Template | Duplication Material |
+|---|---|
+| Honing | Flint |
+| Warding | Iron Nugget |
+| Tempering | Coal |
+| Grinding | Stone |
 
 ## Levels and XP Cost by Material
 

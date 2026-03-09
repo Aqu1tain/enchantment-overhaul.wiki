@@ -17,12 +17,17 @@ The anvil is a maintenance workshop. No interaction with enchantments.
 | Source | Status | Details |
 |---|---|---|
 | Enchanting Table | Reworked | Same block, new UI: catalogue + reagent + lapis + XP |
-| Structure loot (items) | Dead | No more pre-enchanted items |
-| Structure loot (books) | Curated | Specific books per structure |
+| Structure loot (items) | Slight chance | Equipment has a small chance to spawn with 1 enchantment (scales with material slots) |
+| Structure loot (books) | Curated | Specific books per structure, with overlap across multiple locations |
 | Fishing | Dead | No more enchanted items |
 | Mob equipment | Dead | Empty enchantment tag override |
-| Librarian trades | Alive | Levelless books, serve as unlock keys |
+| Villager trades (books) | Alive | Librarian, Cleric, Weaponsmith — 50% chance, common books only |
+| Villager trades (items) | Alive | Pre-enchanted items respect slot limits |
 | /enchant | Intact | Preserved for map makers |
+
+## Pre-Enchanted Loot
+
+Equipment found in any loot table has a slight chance of spawning with one random enchantment at level 1. The chance scales with the item's slot count: ~9% for wood/leather (3 slots), ~12% for iron (4 slots), ~15% for diamond (5 slots), ~18% for gold (6 slots). Curses, Mending, and disabled enchantments are excluded.
 
 # Bait System (Fishing)
 

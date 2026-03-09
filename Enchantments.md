@@ -38,7 +38,7 @@
 |---|---|---|---|
 | Veil | I | Helmet | Mobs detect much closer, nametag hidden through walls |
 | Last Stand | III | Chestplate | Below 20% HP, damage reduced 10%/level |
-| Step-Up | I | Boots | Walk up 1-block heights without jumping |
+| Step-Up | I | Boots | Walk up 1-block heights without jumping (disabled while sneaking) |
 | Buoyancy | I | Boots | Float on water surface |
 | Venom | II | Sword/Spear | Apply Poison I for 4/6 seconds |
 | Magnetic | III | Pick/Shovel/Hoe | Drops teleported within 3/5/8 blocks |
@@ -110,40 +110,65 @@
 
 ## Book Sources by Structure
 
-Harder structures yield stronger enchantments. Drop chance scales with difficulty.
+Harder structures yield stronger enchantments. Drop chance scales with difficulty. Many enchantments appear in multiple structures to reduce frustration.
 
-### Easy (15% per chest)
+### Easy (~5% per book)
 
 | Structure | Enchantments |
 |---|---|
-| Village | Feather Falling, Step-Up, Knockback |
+| Village Temple | Feather Falling, Step-Up, Knockback |
+| Village Weaponsmith | Knockback |
+| Village Armorer | Feather Falling |
+| Village Toolsmith | Step-Up |
+| Village Fisher | Luck of the Sea, Lure |
+| Village Houses (all biomes) | Feather Falling, Knockback, Step-Up (~2% each) |
 | Igloo | Frost Walker |
-| Shipwreck | Luck of the Sea, Buoyancy, Lure |
+| Shipwreck (treasure) | Luck of the Sea, Buoyancy, Lure |
+| Shipwreck (supply) | Buoyancy |
 
-### Medium (25% per chest)
-
-| Structure | Enchantments |
-|---|---|
-| Desert Temple | Channeling, Curse of Fragility |
-| Jungle Temple | Thorns, Curse of Vanishing |
-| Ocean Ruins | Depth Strider, Aqua Affinity, Respiration |
-| Mineshaft | Silk Touch, Magnetic |
-| Pillager Outpost | Multishot, Piercing, Quick Charge, Homing |
-
-### Hard (35% per chest)
+### Medium (~12% per book)
 
 | Structure | Enchantments |
 |---|---|
-| Buried Treasure | Riptide, Loyalty |
-| Nether Fortress | Fire Aspect, Flame, Venom |
-| Woodland Mansion | Sweeping Edge, Looting, Curse of Hunger |
-| Bastion Remnant | Soul Speed |
-| Stronghold | Infinity, Fortune |
+| Simple Dungeon | Knockback, Thorns |
+| Ruined Portal | Curse of Fragility, Vanishing Curse |
+| Underwater Ruin (small) | Aqua Affinity, Respiration |
+| Desert Temple | Channeling, Curse of Fragility, Fire Aspect |
+| Jungle Temple | Thorns, Vanishing Curse, Looting, Curse of Hunger |
+| Ocean Ruins (big) | Depth Strider, Aqua Affinity, Respiration, Riptide, Loyalty |
+| Mineshaft | Silk Touch, Magnetic, Fortune |
+| Pillager Outpost | Multishot, Piercing, Quick Charge, Homing, Sweeping Edge |
 
-### Endgame (50% per chest)
+### Hard (~12-17% per book)
+
+| Structure | Enchantments |
+|---|---|
+| Buried Treasure | Riptide, Loyalty, Depth Strider |
+| Nether Fortress | Fire Aspect, Flame, Venom, Looting |
+| Woodland Mansion | Sweeping Edge, Looting, Curse of Hunger, Silk Touch, Thorns |
+| Bastion (treasure) | Soul Speed |
+| Bastion (bridge) | Soul Speed |
+| Bastion (hoglin stable) | Soul Speed, Fire Aspect |
+| Bastion (other) | Soul Speed |
+| Stronghold Library | Infinity, Fortune |
+| Stronghold Corridor | Fortune |
+| Stronghold Crossing | Infinity |
+
+### Endgame (~12-50% per book)
 
 | Structure | Enchantments |
 |---|---|
 | Ancient City | Veil, Swift Sneak, Curse of Binding |
-| Trial Chambers | Wind Burst, Breach, Lunge, Last Stand |
-| End City | Mending |
+| Trial Chambers (rare) | Wind Burst, Breach, Lunge, Last Stand |
+| Trial Chambers (ominous rare) | Wind Burst, Breach, Lunge, Last Stand |
+| End City | Mending (50%) |
+
+## Villager Trades
+
+Librarians, clerics, and weaponsmiths have a 50% chance to offer a level-1 book trade. These are common books already findable in villages.
+
+| Villager | Books |
+|---|---|
+| Librarian | Feather Falling, Knockback |
+| Cleric | Frost Walker, Luck of the Sea |
+| Weaponsmith | Step-Up |
