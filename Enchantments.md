@@ -27,7 +27,7 @@
 | Aqua Affinity | I | Helmet | Normal mining underwater |
 | Sweeping Edge | III | Sword | Increased sweep damage |
 | Knockback | II | Sword/Spear | Push target back |
-| Feather Falling | IV | Boots | Reduce fall damage |
+| Feather Falling | IV | Boots | Reduce fall damage, prevent crop trampling |
 | Quick Charge | III | Crossbow | Reduce reload time |
 | Lunge | III | Spear | Propel forward during jab |
 | Mending | I (3 slots) | Any | XP repairs item |
