@@ -1,18 +1,18 @@
-# System 2: Innate Material Properties
+# Innate Material Properties
 
-Specialized protections are no longer enchantments. They are intrinsic properties of the armor material.
+Specialized protections are intrinsic properties of armor materials, not enchantments.
 
 ## Resistances
 
-| Material | Innate Resistance | Justification |
+| Material | Resistance | Reduction |
 |---|---|---|
-| Copper | Fire | Molten metal, heat-treated |
-| Iron | Projectiles | Heavy, dense, stops arrows |
-| Diamond | Explosions | Hardest material |
-| Gold | Magic | High enchantment affinity in vanilla |
-| Netherite | Fire | Already doesn't burn in lava |
-| Leather | None | It's leather |
+| Copper | Fire | 5% per piece |
+| Netherite | Fire | 5% per piece |
+| Iron | Projectiles | 5% per piece |
+| Chainmail | Projectiles | 5% per piece |
+| Diamond | Explosions | 5% per piece |
+| Gold | Magic | 5% per piece |
 
-## Scaling
+Full set = 20% reduction. Mixed sets stack additively.
 
-The bonus scales with the number of pieces worn. Full set = full bonus. Two pieces = half bonus. Mixed sets become a strategic choice.
+Leather has no innate resistance.

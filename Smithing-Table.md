@@ -1,24 +1,17 @@
-# System 1: Smithing Table — Stat Boosts
+# Smithing Table — Stat Boosts
 
-Templates found in structures determine the upgrade type. The material in the second slot determines the level. One upgrade per category per item. Each upgrade leaves a visual mark on the 3D model and inventory sprite, cumulative with cosmetic trims.
+Templates found in structures determine the upgrade type. The material in the second slot determines the level. One upgrade per category per item.
 
 ## Templates
 
 | Template | Replaces | Effect | Sources |
 |---|---|---|---|
 | Honing | Sharpness, Power, Density | Weapon damage | Weaponsmith, Pillager Outpost, Stronghold Library, Dungeon |
-| Warding | Protection | Damage reduction (invisible EPF) | Armorer, Bastion Treasure, Buried Treasure, Jungle Temple |
+| Warding | Protection | Damage reduction | Armorer, Bastion Treasure, Buried Treasure, Jungle Temple |
 | Tempering | Unbreaking | Durability | Toolsmith, Mineshaft, Desert Pyramid, Shipwreck |
-| Grinding | Efficiency | Mining/tool speed | Mineshaft, Dungeon, Desert Pyramid, Ruined Portal, Trial Chambers |
+| Grinding | Efficiency | Mining speed | Mineshaft, Dungeon, Desert Pyramid, Ruined Portal, Trial Chambers |
 
-Templates can be duplicated: 7 Copper Ingots + 1 unique material in a crafting table.
-
-| Template | Duplication Material |
-|---|---|
-| Honing | Flint |
-| Warding | Iron Nugget |
-| Tempering | Coal |
-| Grinding | Stone |
+Templates can be duplicated via crafting.
 
 ## Levels and XP Cost by Material
 
@@ -30,11 +23,4 @@ Templates can be duplicated: 7 Copper Ingots + 1 unique material in a crafting t
 | Diamond | IV | 8 levels |
 | Netherite | V | 12 levels |
 
-## Visual Changes
-
-Each upgrade leaves a visible mark. Upgrades stack with each other AND with cosmetic trims. Two visual layers: mode (trims) + function (smithing).
-
-- **Honing**: blade/edge color changes based on material
-- **Warding**: rivets or metallic bands on armor
-- **Tempering**: golden/metallic band around the handle
-- **Grinding**: shine/brilliance on the tool head
+Upgrades must be applied in order — you can't skip levels.
