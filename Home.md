@@ -17,4 +17,4 @@ This mod separates vanilla enchanting into three distinct systems, making each d
 ## Credits
 
 - **Aqu1tain** — design and development
-- **LolloNapo** — textures and art
+- **[LolloNapo](https://modrinth.com/user/Napino)** — textures and art
