@@ -23,4 +23,8 @@ Templates can be duplicated via crafting.
 | Diamond | IV | 8 levels |
 | Netherite | V | 12 levels |
 
-Upgrades must be applied in order — you can't skip levels.
+Any material higher than the current level can be applied. An item at level III can be upgraded directly to V with a Netherite Ingot.
+
+## Visual Changes
+
+Warding and Tempering upgrades on armor are visible as overlays on the 3D model, tinted to match the armor material. Both overlays can stack together and are compatible with vanilla cosmetic trims.
