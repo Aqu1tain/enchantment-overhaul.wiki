@@ -13,3 +13,8 @@ This mod separates vanilla enchanting into three distinct systems, making each d
 - [[Enchantments]] — full list of enchantments, reagents, and book sources
 - [[Anvil and Loot]] — anvil rework, loot distribution, XP economy
 - [[Advancements]] — custom advancements
+
+## Credits
+
+- **Aqu1tain** — design and development
+- **LolloNapo** — textures and art
