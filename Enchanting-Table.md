@@ -26,9 +26,13 @@ Special items: Trident/Mace/Elytra (5), Turtle Helmet (5), Crossbow (4), Bow/Fis
 
 Find enchanted books in structures, place them in chiseled bookshelves around the enchanting table. The enchantment appears in the catalogue. The book is not consumed — permanent key.
 
-Chiseled bookshelves with books emit enchanting particles toward the table, showing the connection visually.
+Chiseled bookshelves with books emit enchanting particles toward the table, showing the connection visually. Hovering on a slotted book in a chiseled bookshelf shows the enchantment name above the hotbar without breaking the shelf.
 
 **Normal bookshelves** reduce reagent cost. 0 bookshelves = full cost. 15 bookshelves = 50% discount.
+
+## Stronghold Library
+
+The vanilla Stronghold Library has been remodeled into a starter enchanting room. The center now hosts an obsidian pedestal flanked by chiseled bookshelves pre-filled with random enchanted books drawn from the early-game pool. This gives players a guaranteed first taste of the enchanting catalogue once they reach the Stronghold.
 
 ## UI Layout
 

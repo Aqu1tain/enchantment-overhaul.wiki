@@ -11,7 +11,14 @@ Templates found in structures determine the upgrade type. The material in the se
 | Tempering | Unbreaking | Durability | Toolsmith, Mineshaft, Desert Pyramid, Shipwreck |
 | Grinding | Efficiency | Mining speed | Mineshaft, Dungeon, Desert Pyramid, Ruined Portal, Trial Chambers |
 
-Templates can be duplicated via crafting.
+Templates can be duplicated via crafting. Each template uses the same shape (8 copper ingots surrounding the template) but a unique signature material in the top center slot:
+
+| Template | Signature Material |
+|---|---|
+| Honing | Flint |
+| Warding | Iron Ingot |
+| Tempering | Obsidian |
+| Grinding | Stone |
 
 ## Levels and XP Cost by Material
 
