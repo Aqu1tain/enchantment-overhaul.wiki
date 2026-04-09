@@ -9,6 +9,8 @@ The enchanting table no longer rolls random enchantments. You find enchanted boo
 ## Early Game (Overworld Start)
 
 1. Find a smithing template. Honing, Warding, Tempering, or Grinding templates spawn in structure chests. Your first one will likely come from a village weaponsmith or a dungeon.
+
+![Tempering template found in a desert pyramid chest](images/template-loot.png)
 2. Upgrade your gear. Place the template in the [[Smithing Table]] with a Copper Ingot for a level I boost. Iron, Gold, Diamond, and Netherite give higher tiers.
 3. Duplicate your template. Surround the template with 8 Copper Ingots and the matching signature material in a crafting table. See [[Smithing Table]] for materials.
 
