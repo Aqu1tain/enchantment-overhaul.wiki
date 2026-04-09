@@ -110,3 +110,5 @@ Each enchantment requires a specific reagent item in the [[Enchanting Table]] al
 ## Enchanted Book Display
 
 Enchanted books display as "<Enchantment> Book" in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip.
+
+![Fortune Book tooltip](images/book-tooltip.png)
