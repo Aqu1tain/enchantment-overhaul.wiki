@@ -1,6 +1,6 @@
 # Enchantment List
 
-## Vanilla Enchantments Kept (21)
+## Vanilla Enchantments Kept (22)
 
 | Enchantment | Max | Item | Effect |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | Aqua Affinity | I | Helmet | Normal mining underwater |
 | Sweeping Edge | III | Sword | Increased sweep damage |
 | Knockback | II | Sword/Spear | Push target back |
+| Punch | II | Bow | Arrows push target back |
 | Feather Falling | IV | Boots | Reduce fall damage, prevent crop trampling |
 | Quick Charge | III | Crossbow | Reduce reload time |
 | Lunge | III | Spear | Propel forward during jab |
@@ -44,7 +45,7 @@
 | Curse of Fragility | I | Any | Double durability damage, +1 slot |
 | Curse of Hunger | I | Armor | +30% hunger per piece, +1 slot |
 
-## Disabled Enchantments (13)
+## Disabled Enchantments (12)
 
 These are replaced by the [[Smithing Table]] or [[Innate Material Properties]] systems.
 
@@ -62,7 +63,6 @@ These are replaced by the [[Smithing Table]] or [[Innate Material Properties]] s
 | Bane of Arthropods | Removed |
 | Unbreaking | Smithing (Tempering) |
 | Efficiency | Smithing (Grinding) |
-| Punch | Removed |
 
 ## Reagent Table
 
@@ -93,6 +93,7 @@ Each enchantment requires a specific reagent item in the [[Enchanting Table]] al
 | Aqua Affinity | Prismarine Crystals |
 | Sweeping Edge | Iron Nugget |
 | Knockback | Piston |
+| Punch | Snowball |
 | Lunge | Slime Ball |
 | Feather Falling | Feather |
 | Quick Charge | String |

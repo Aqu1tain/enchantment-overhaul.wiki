@@ -27,17 +27,17 @@ You duplicate templates via shaped crafting. Each uses the same shape (8 copper 
 ![Tempering template duplication](images/duplication-tempering.png)
 ![Grinding template duplication](images/duplication-grinding.png)
 
-## Levels and XP Cost by Material
+## Levels by Material
 
-| Material | Level | XP Cost |
-|---|---|---|
-| Copper | I | 1 level |
-| Iron | II | 3 levels |
-| Gold | III | 5 levels |
-| Diamond | IV | 8 levels |
-| Netherite | V | 12 levels |
+| Material | Level |
+|---|---|
+| Copper | I |
+| Iron | II |
+| Gold | III |
+| Diamond | IV |
+| Netherite | V |
 
-Any material higher than the current level works. An item at level III goes directly to V with a Netherite Ingot. Unupgraded items (level 0) start at any tier.
+No XP cost. The only cost is the template and the material. Any material higher than the current level works. An item at level III goes directly to V with a Netherite Ingot. Unupgraded items (level 0) start at any tier.
 
 ### What each upgrade modifies
 

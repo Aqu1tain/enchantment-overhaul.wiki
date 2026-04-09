@@ -20,14 +20,14 @@ Enchanted books are found in structure loot chests. Each structure has a curated
 
 | Structure | Enchantments |
 |---|---|
-| Simple Dungeon | Knockback, Thorns |
+| Simple Dungeon | Knockback, Thorns, Punch |
 | Ruined Portal | Curse of Fragility, Vanishing Curse |
 | Underwater Ruin (small) | Aqua Affinity, Respiration |
 | Desert Temple | Channeling, Curse of Fragility, Fire Aspect |
 | Jungle Temple | Thorns, Vanishing Curse, Looting, Curse of Hunger |
 | Ocean Ruins (big) | Depth Strider, Aqua Affinity, Respiration, Riptide, Loyalty |
 | Mineshaft | Silk Touch, Fortune |
-| Pillager Outpost | Multishot, Piercing, Quick Charge, Sweeping Edge |
+| Pillager Outpost | Multishot, Piercing, Quick Charge, Sweeping Edge, Punch |
 
 ## Hard (Nether / Deep Overworld)
 
