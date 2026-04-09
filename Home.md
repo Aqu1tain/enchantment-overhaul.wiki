@@ -32,5 +32,5 @@ New to the mod? Start with the [[Getting Started]] guide.
 
 ## Credits
 
-- Akitain: design and development
+- [Akitain](https://modrinth.com/user/akitain): design and development
 - [LolloNapo](https://modrinth.com/user/Napino): textures and art
