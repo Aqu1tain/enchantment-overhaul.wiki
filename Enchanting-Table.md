@@ -2,6 +2,8 @@
 
 The enchanting table keeps the same block and appearance. The UI changes completely. A catalogue replaces vanilla RNG. You pay with a reagent and XP.
 
+![Enchanting setup with bookshelves](images/enchanting-setup.png)
+
 ## Slot System
 
 Each enchantable item has a max slot count determined by the material. Each enchantment level costs 1 slot. You cannot exceed the maximum.
@@ -38,6 +40,8 @@ Normal bookshelves reduce reagent cost. The discount is linear: each bookshelf r
 The vanilla Stronghold Library has been remodeled into a starter enchanting room. The center now hosts an obsidian pedestal flanked by chiseled bookshelves pre-filled with random enchanted books drawn from the early-game pool. This gives you a guaranteed first taste of the enchanting catalogue once you reach the Stronghold.
 
 ## UI Layout
+
+![Catalogue UI with tooltip](images/catalogue-ui.png)
 
 Left side (2 slots): item on top, reagent on the bottom.
 
