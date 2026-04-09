@@ -41,6 +41,8 @@ Normal bookshelves reduce reagent cost. The discount is linear: each bookshelf r
 
 The vanilla Stronghold Library has been remodeled into a starter enchanting room. The center now hosts an obsidian pedestal flanked by chiseled bookshelves pre-filled with random enchanted books drawn from the early-game pool. This gives you a guaranteed first taste of the enchanting catalogue once you reach the Stronghold.
 
+![Remodeled Stronghold Library](images/stronghold-library.png)
+
 ## UI Layout
 
 ![Catalogue UI with tooltip](images/catalogue-ui.png)
