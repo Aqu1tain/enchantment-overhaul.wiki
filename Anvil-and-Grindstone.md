@@ -45,4 +45,4 @@ Restoration XP Cost:
 
 The grindstone removes all enchantments from an item but permanently reduces the max slot count by 1. Re-enchanting becomes progressively more constrained unless you restore the slot via the anvil (see above).
 
-The penalty is visible in the [[Enchanting Table]] slot bar.
+The penalty appears as dark red "broken" pips at the end of the [[Enchanting Table]] slot bar.
