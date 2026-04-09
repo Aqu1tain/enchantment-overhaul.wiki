@@ -11,4 +11,4 @@ XP is consumed by four systems. Mending still converts XP orbs into durability, 
 
 ## Tension
 
-Every XP level spent on enchanting or smithing is a level that Mending can't use for repairs. Players who enchant aggressively may find their gear degrading faster. This creates a natural pacing mechanism that prevents rushing everything at once.
+Every XP level spent on enchanting or smithing is a level Mending cannot use for repairs. Players who enchant aggressively will find their gear degrading faster. This creates a natural pacing mechanism.

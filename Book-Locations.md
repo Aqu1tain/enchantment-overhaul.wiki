@@ -1,6 +1,6 @@
 # Book Locations
 
-Enchanted books are found in structure loot chests. Each structure has a curated pool with no random enchantments. Place books in chiseled bookshelves near the [[Enchanting Table]] to permanently unlock them in the catalogue.
+Enchanted books are found in structure loot chests. Each structure has a curated pool with no random enchantments. Place books in chiseled bookshelves near the [[Enchanting Table]] to permanently add them to the catalogue.
 
 ## Easy (Overworld Surface)
 
@@ -62,4 +62,4 @@ These 8 enchantments (Veil, Swift Sneak, Curse of Binding, Wind Burst, Breach, L
 | Cleric | Frost Walker, Luck of the Sea |
 | Weaponsmith | Step-Up |
 
-Villager-sold books are limited to common enchantments. Rare and endgame books can only be found through exploration.
+Villager-sold books are limited to common enchantments. Rare and endgame books are found only through exploration.

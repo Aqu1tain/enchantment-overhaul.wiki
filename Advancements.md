@@ -9,7 +9,7 @@ Six custom advancements integrated into vanilla advancement tabs.
 | Page Turner | Pick up an enchanted book | Adventure root |
 | Forbidden Knowledge | Place an endgame enchanted book in a chiseled bookshelf | Page Turner |
 
-Endgame enchantments that trigger Forbidden Knowledge: Veil, Swift Sneak, Curse of Binding, Wind Burst, Breach, Lunge, Last Stand, Mending.
+Endgame enchantments triggering Forbidden Knowledge: Veil, Swift Sneak, Curse of Binding, Wind Burst, Breach, Lunge, Last Stand, Mending.
 
 ## Story Tab
 

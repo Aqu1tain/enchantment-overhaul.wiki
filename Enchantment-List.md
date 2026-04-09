@@ -39,29 +39,29 @@
 |---|---|---|---|
 | Veil | I | Helmet | Mobs detect at 25% of their base follow range, nametag hidden to other players |
 | Last Stand | III | Chestplate | Below 20% HP, -10% damage taken per level |
-| Step-Up | I | Boots | Adds 0.4 to step height (0.6 → 1.0), walk up full blocks without jumping. Disabled while sneaking. |
+| Step-Up | I | Boots | Adds 0.4 to step height (0.6 to 1.0), walk up full blocks without jumping. Disabled while sneaking. |
 | Venom | II | Sword/Spear | Apply Poison on hit |
 | Curse of Fragility | I | Any | Double durability damage, +1 slot |
 | Curse of Hunger | I | Armor | +30% hunger per piece, +1 slot |
 
 ## Disabled Enchantments (13)
 
-These are replaced by the [[Smithing Table]] or [[Innate Material Properties]] systems and cannot be applied.
+These are replaced by the [[Smithing Table]] or [[Innate Material Properties]] systems.
 
 | Enchantment | Replaced By |
 |---|---|
-| Protection | Smithing ([[Smithing Table|Warding]]) |
-| Fire Protection | Innate ([[Innate Material Properties|Copper/Netherite]]) |
-| Blast Protection | Innate ([[Innate Material Properties|Diamond]]) |
-| Projectile Protection | Innate ([[Innate Material Properties|Iron/Chainmail]]) |
-| Sharpness | Smithing ([[Smithing Table|Honing]]) |
-| Power | Smithing ([[Smithing Table|Honing]]) |
-| Density | Smithing ([[Smithing Table|Honing]]) |
-| Impaling | Smithing ([[Smithing Table|Honing]]) |
+| Protection | Smithing (Warding) |
+| Fire Protection | Innate (Copper/Netherite) |
+| Blast Protection | Innate (Diamond) |
+| Projectile Protection | Innate (Iron/Chainmail) |
+| Sharpness | Smithing (Honing) |
+| Power | Smithing (Honing) |
+| Density | Smithing (Honing) |
+| Impaling | Smithing (Honing) |
 | Smite | Removed |
 | Bane of Arthropods | Removed |
-| Unbreaking | Smithing ([[Smithing Table|Tempering]]) |
-| Efficiency | Smithing ([[Smithing Table|Grinding]]) |
+| Unbreaking | Smithing (Tempering) |
+| Efficiency | Smithing (Grinding) |
 | Punch | Removed |
 
 ## Reagent Table
@@ -109,4 +109,4 @@ Each enchantment requires a specific reagent item in the [[Enchanting Table]] al
 
 ## Enchanted Book Display
 
-Enchanted books display as **"<Enchantment> Book"** in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip.
+Enchanted books display as "<Enchantment> Book" in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip.

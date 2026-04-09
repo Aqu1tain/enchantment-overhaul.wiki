@@ -17,9 +17,9 @@ Leather has no innate resistance.
 
 ## Stacking Formula
 
-Each matching piece reduces incoming damage by 5%. The formula is:
+Each matching piece reduces incoming damage by 5%. The formula:
 
-`damage x (1.0 - 0.05 x matching_pieces)`
+damage x (1.0 - 0.05 x matching_pieces)
 
 | Matching Pieces | Damage Reduction |
 |---|---|

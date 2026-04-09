@@ -16,9 +16,9 @@ The anvil is a maintenance station. Enchantment combining has been removed. Book
 
 ### Slot Restoration
 
-After a grindstone removes enchantments and applies a -1 slot penalty, the anvil can restore the lost slot. Place the item in the left slot and its matching repair material in the right slot.
+After a grindstone removes enchantments and applies a -1 slot penalty, the anvil restores the lost slot. Place the item in the left slot and the matching repair material in the right slot.
 
-**Repair Materials:**
+Repair Materials:
 
 | Item Material | Repair Material |
 |---|---|
@@ -31,7 +31,7 @@ After a grindstone removes enchantments and applies a -1 slot penalty, the anvil
 | Wood | Oak Planks |
 | Stone | Cobblestone |
 
-**Restoration XP Cost:**
+Restoration XP Cost:
 
 | Item Material | XP Cost |
 |---|---|
@@ -43,6 +43,6 @@ After a grindstone removes enchantments and applies a -1 slot penalty, the anvil
 
 ## Grindstone
 
-The grindstone removes **all** enchantments from an item but permanently reduces its max slot count by 1. This makes re-enchanting progressively more constrained unless you restore the slot via the anvil (see above).
+The grindstone removes all enchantments from an item but permanently reduces the max slot count by 1. Re-enchanting becomes progressively more constrained unless you restore the slot via the anvil (see above).
 
-The penalty is visible in the [[Enchanting Table]]'s slot bar.
+The penalty is visible in the [[Enchanting Table]] slot bar.
