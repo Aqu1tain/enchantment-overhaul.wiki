@@ -1,6 +1,6 @@
 # Book Locations
 
-Enchanted books are found in structure loot chests. Each structure has a curated pool — no random enchantments. Place books in chiseled bookshelves near the [[Enchanting Table]] to permanently unlock them in the catalogue.
+Enchanted books are found in structure loot chests. Each structure has a curated pool with no random enchantments. Place books in chiseled bookshelves near the [[Enchanting Table]] to permanently unlock them in the catalogue.
 
 ## Easy (Overworld Surface)
 
@@ -41,7 +41,7 @@ Enchanted books are found in structure loot chests. Each structure has a curated
 | Stronghold Corridor | Fortune |
 | Stronghold Crossing | Infinity |
 
-The Stronghold Library has been remodeled with chiseled bookshelves pre-filled with books from the easy pool — a ready-made starter enchanting setup.
+The Stronghold Library has been remodeled with chiseled bookshelves pre-filled with books from the easy pool, acting as a ready-made starter enchanting setup.
 
 ## Endgame
 

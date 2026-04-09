@@ -2,13 +2,13 @@
 
 ## Anvil
 
-The anvil is a maintenance station. Enchantment combining has been removed — books go in chiseled bookshelves instead (see [[Enchanting Table]]).
+The anvil is a maintenance station. Enchantment combining has been removed. Books go in chiseled bookshelves instead (see [[Enchanting Table]]).
 
 | Action | Status |
 |---|---|
-| Repair (material) | Works — fixed cost, no escalation |
+| Repair (material) | Works, fixed cost, no escalation |
 | Rename | Works |
-| Slot restoration | Works — restores grindstone penalties |
+| Slot restoration | Works, restores grindstone penalties |
 | Book application | Removed |
 | Item + item combining | Removed |
 | Too Expensive | Removed |

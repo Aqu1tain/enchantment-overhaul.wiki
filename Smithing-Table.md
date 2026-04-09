@@ -1,4 +1,4 @@
-# Smithing Table — Stat Boosts
+# Smithing Table (Stat Boosts)
 
 Templates found in structures determine the upgrade type. The material in the second slot determines the level. One upgrade per category per item.
 

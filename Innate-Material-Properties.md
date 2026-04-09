@@ -19,13 +19,13 @@ Leather has no innate resistance.
 
 Each matching piece reduces incoming damage by 5%. The formula is:
 
-`damage × (1.0 - 0.05 × matching_pieces)`
+`damage x (1.0 - 0.05 x matching_pieces)`
 
 | Matching Pieces | Damage Reduction |
 |---|---|
-| 1 | 5% (×0.95) |
-| 2 | 10% (×0.90) |
-| 3 | 15% (×0.85) |
-| 4 (full set) | 20% (×0.80) |
+| 1 | 5% (x0.95) |
+| 2 | 10% (x0.90) |
+| 3 | 15% (x0.85) |
+| 4 (full set) | 20% (x0.80) |
 
-Mixed sets stack additively — 2 Iron + 2 Diamond gives 10% vs projectiles and 10% vs explosions independently.
+Mixed sets stack additively. 2 Iron + 2 Diamond gives 10% vs projectiles and 10% vs explosions independently.

@@ -4,7 +4,7 @@
 
 You need to unlock enchantments first. Find enchanted books in structure chests (see [[Book Locations]]) and place them in chiseled bookshelves within 2 blocks of the enchanting table. Each book permanently unlocks its enchantment in the catalogue.
 
-## I can't apply this enchantment — not enough slots
+## I can't apply this enchantment, not enough slots
 
 Every item has a maximum slot count based on its material (see [[Enchanting Table]]). Each enchantment level costs 1 slot. You can gain extra slots by applying curses (+1 per curse) or by upgrading to a better material tier.
 
@@ -18,11 +18,11 @@ They've been replaced by smithing upgrades: Honing (damage), Warding (protection
 
 ## How do I remove enchantments?
 
-Use the grindstone. It strips all enchantments from the item but permanently reduces its max slot count by 1. The lost slot can be restored at the [[Anvil and Grindstone|Anvil and Grindstone]] using the item's repair material and some XP.
+Use the grindstone. It strips all enchantments from the item but permanently reduces its max slot count by 1. The lost slot can be restored at the [[Anvil and Grindstone|anvil]] using the item's repair material and some XP.
 
 ## Why does gold armor have more enchantment slots than diamond?
 
-Intentional. Gold has 6 slots (the highest) but the lowest protection. It rewards players who sacrifice defense for magical power — a deliberate risk/reward tradeoff.
+Intentional. Gold has 6 slots (the highest) but the lowest protection. It rewards players who sacrifice defense for magical power.
 
 ## Can mobs spawn with enchanted gear?
 

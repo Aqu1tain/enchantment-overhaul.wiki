@@ -1,4 +1,4 @@
-# Enchanting Table — Magic Only
+# Enchanting Table (Magic Only)
 
 The enchanting table keeps its block and appearance. The UI changes completely. The vanilla RNG system is replaced by a catalogue unlocked through exploration, paid with Reagent + XP.
 
@@ -15,7 +15,7 @@ Each enchantable item has a max slot count determined by its material. Each ench
 | Netherite | 5 | Same as Diamond |
 | Gold | 6 | Fortune III (3) + Thorns III (3) |
 
-Gold's 6 slots make it the best material for enchanting despite having the lowest protection. This is intentional — gold rewards players willing to sacrifice defense for magical power.
+Gold's 6 slots make it the best material for enchanting despite having the lowest protection. This is intentional: gold rewards players willing to sacrifice defense for magical power.
 
 Special items: Trident/Mace/Elytra (5), Turtle Helmet (5), Crossbow (4), Bow/Fishing Rod (3).
 
@@ -27,7 +27,7 @@ Special items: Trident/Mace/Elytra (5), Turtle Helmet (5), Crossbow (4), Bow/Fis
 
 ## Unlocking
 
-Find enchanted books in structures, place them in chiseled bookshelves around the enchanting table. The enchantment appears in the catalogue. The book is not consumed — permanent key.
+Find enchanted books in structures, place them in chiseled bookshelves around the enchanting table. The enchantment appears in the catalogue. The book is not consumed and acts as a permanent key.
 
 Chiseled bookshelves with books emit enchanting particles toward the table, showing the connection visually. Hovering on a slotted book in a chiseled bookshelf shows the enchantment name above the hotbar without breaking the shelf.
 
@@ -39,17 +39,17 @@ The vanilla Stronghold Library has been remodeled into a starter enchanting room
 
 ## UI Layout
 
-**Left side — 2 slots**: item (top), reagent (bottom).
+**Left side (2 slots)**: item on top, reagent on the bottom.
 
-**Right side — Scrollable catalogue**. Each row shows the enchantment name and a level selector (I, II, III...). Hovering shows the reagent cost, XP cost, and slot cost.
+**Right side (scrollable catalogue)**: each row shows the enchantment name and a level selector (I, II, III...). Hovering shows the reagent cost, XP cost, and slot cost.
 
-**Bottom — Visual slot bar**. Pips show used, pending, and free slots. Scales to fit any slot count.
+**Bottom (visual slot bar)**: pips show used, pending, and free slots. Scales to fit any slot count.
 
 ## Cost
 
 Each enchantment costs a specific reagent and XP levels:
-- **Reagent** — thematic item specific to each enchantment. Base cost is 2 per level, reduced by normal bookshelves (up to 50% at 15 bookshelves).
-- **XP levels** — 2 (level I), 4 (level II), 7 (level III), 10 (level IV+). Mending always costs 8 XP regardless of level.
+- **Reagent**: a thematic item specific to each enchantment. Base cost is 2 per level, reduced by normal bookshelves (up to 50% at 15 bookshelves).
+- **XP levels**: 2 (level I), 4 (level II), 7 (level III), 10 (level IV+). Mending always costs 8 XP regardless of level.
 
 ### Example: Fortune III on Diamond Pickaxe (5 slots, 10 bookshelves)
 
@@ -72,4 +72,4 @@ Curses cost 0 slots and grant +1 bonus slot instead. This is the primary way to 
 
 ## Grindstone
 
-Removes all enchantments but permanently reduces max slots by 1. The penalty is visible in the slot bar. The anvil can restore lost slots using the matching repair material (see [[Anvil and Loot]]).
+Removes all enchantments but permanently reduces max slots by 1. The penalty is visible in the slot bar. The anvil can restore lost slots using the matching repair material (see [[Anvil and Grindstone]]).

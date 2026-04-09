@@ -4,7 +4,7 @@ This mod changes how enchanting works from the ground up. Here's what to expect 
 
 ## What's Different
 
-The enchanting table no longer rolls random enchantments. Instead you unlock specific enchantments by finding enchanted books in structures and placing them in chiseled bookshelves near the table. Stat enchantments like Sharpness, Protection, Unbreaking, and Efficiency are gone entirely — they're now smithing upgrades applied at the [[Smithing Table]].
+The enchanting table no longer rolls random enchantments. Instead you unlock specific enchantments by finding enchanted books in structures and placing them in chiseled bookshelves near the table. Stat enchantments like Sharpness, Protection, Unbreaking, and Efficiency have been replaced by smithing upgrades applied at the [[Smithing Table]].
 
 ## Early Game (Overworld Start)
 
@@ -14,7 +14,7 @@ The enchanting table no longer rolls random enchantments. Instead you unlock spe
 
 ## Mid Game (Structures)
 
-4. **Collect enchanted books.** Each structure has a curated pool — villages have Feather Falling and Knockback, dungeons have Thorns, mineshafts have Fortune and Silk Touch. See [[Book Locations]] for the full list.
+4. **Collect enchanted books.** Each structure has a curated pool. Villages have Feather Falling and Knockback, dungeons have Thorns, mineshafts have Fortune and Silk Touch. See [[Book Locations]] for the full list.
 5. **Set up an enchanting station.** Place chiseled bookshelves within 2 blocks of an enchanting table. Slot your books in. Each book permanently unlocks that enchantment in the catalogue.
 6. **Enchant your gear.** Open the enchanting table, select an enchantment from the catalogue, place the matching [[reagent|Enchantment List]] in the bottom slot, and pay the XP cost.
 7. **Surround with normal bookshelves.** Each bookshelf (up to 15) reduces the reagent cost by ~3.3%, maxing at 50% discount.

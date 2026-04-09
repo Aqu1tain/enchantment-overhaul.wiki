@@ -7,10 +7,10 @@
 | Enchanting Table | Reworked | Catalogue UI, reagent + XP cost (see [[Enchanting Table]]) |
 | Structure loot (books) | Curated | Specific books per structure (see [[Book Locations]]) |
 | Structure loot (items) | Slight chance | Small chance of 1 random enchantment at level 1 |
-| Fishing | Reworked | No enchanted books or enchanted items — drops reagent materials instead |
+| Fishing | Reworked | No enchanted books or enchanted items. Drops reagent materials instead. |
 | Piglin bartering | Reworked | Soul Speed books only, no enchanted boots |
 | Mob equipment | Difficulty-scaled | See [[Mob Equipment]] |
-| Villager trades (books) | Alive | Librarian, Cleric, Weaponsmith — common books only (see [[Book Locations]]) |
+| Villager trades (books) | Alive | Librarian, Cleric, Weaponsmith sell common books only (see [[Book Locations]]) |
 | Crafting repair | Disabled | [[Anvil and Grindstone|Anvil]] is the only repair path |
 | /enchant | Intact | Preserved for map makers |
 
@@ -25,4 +25,4 @@ Equipment found in structure chests has a small chance of spawning with one rand
 | 5 (Diamond, Netherite) | 15% |
 | 6 (Gold) | 18% |
 
-Formula: `slot count × 3%`. Only enchantments compatible with the item are rolled. Curses, Mending, and disabled enchantments are excluded.
+Formula: `slot count x 3%`. Only enchantments compatible with the item are rolled. Curses, Mending, and disabled enchantments are excluded.
