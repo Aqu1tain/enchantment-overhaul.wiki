@@ -15,12 +15,15 @@ Each enchantable item has a max slot count determined by its material. Each ench
 | Netherite | 5 | Same as Diamond |
 | Gold | 6 | Fortune III (3) + Thorns III (3) |
 
+Gold's 6 slots make it the best material for enchanting despite having the lowest protection. This is intentional — gold rewards players willing to sacrifice defense for magical power.
+
 Special items: Trident/Mace/Elytra (5), Turtle Helmet (5), Crossbow (4), Bow/Fishing Rod (3).
 
 ### Slot Rules
 - 1 level = 1 slot
 - Exception: Mending costs 3 slots
-- Curses grant +1 slot instead of consuming one
+- Curses cost 0 slots and grant +1 bonus slot each
+- Grindstone removes all enchantments but permanently reduces max slots by 1 (restorable via anvil)
 
 ## Unlocking
 
@@ -28,7 +31,7 @@ Find enchanted books in structures, place them in chiseled bookshelves around th
 
 Chiseled bookshelves with books emit enchanting particles toward the table, showing the connection visually. Hovering on a slotted book in a chiseled bookshelf shows the enchantment name above the hotbar without breaking the shelf.
 
-**Normal bookshelves** reduce reagent cost. 0 bookshelves = full cost. 15 bookshelves = 50% discount.
+**Normal bookshelves** reduce reagent cost. The discount is linear: each bookshelf reduces the reagent cost by ~3.3%, up to 15 bookshelves for a 50% discount. Beyond 15 bookshelves there is no additional benefit.
 
 ## Stronghold Library
 
@@ -45,8 +48,8 @@ The vanilla Stronghold Library has been remodeled into a starter enchanting room
 ## Cost
 
 Each enchantment costs a specific reagent and XP levels:
-- **Reagent** — thematic item specific to each enchantment, increases with level, reduced by normal bookshelves
-- **XP levels** — 2 (level I), 4 (level II), 7 (level III), 10 (level IV). Mending costs 8.
+- **Reagent** — thematic item specific to each enchantment. Base cost is 2 per level, reduced by normal bookshelves (up to 50% at 15 bookshelves).
+- **XP levels** — 2 (level I), 4 (level II), 7 (level III), 10 (level IV+). Mending always costs 8 XP regardless of level.
 
 ### Example: Fortune III on Diamond Pickaxe (5 slots, 10 bookshelves)
 
@@ -58,7 +61,7 @@ Each enchantment costs a specific reagent and XP levels:
 
 ## Curses
 
-Curses open +1 slot instead of consuming one. Risk/reward tradeoff.
+Curses cost 0 slots and grant +1 bonus slot instead. This is the primary way to expand an item's capacity beyond its material limit. Risk/reward tradeoff.
 
 | Curse | Negative Effect | Bonus |
 |---|---|---|
@@ -69,4 +72,4 @@ Curses open +1 slot instead of consuming one. Risk/reward tradeoff.
 
 ## Grindstone
 
-Removes all enchantments but permanently reduces max slots by 1. The anvil can restore lost slots using the matching repair material.
+Removes all enchantments but permanently reduces max slots by 1. The penalty is visible in the slot bar. The anvil can restore lost slots using the matching repair material (see [[Anvil and Loot]]).

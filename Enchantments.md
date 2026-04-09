@@ -37,9 +37,9 @@
 
 | Enchantment | Max | Item | Effect |
 |---|---|---|---|
-| Veil | I | Helmet | Mobs detect at 25% range, nametag hidden |
-| Last Stand | III | Chestplate | Below 20% HP, -10% damage per level |
-| Step-Up | I | Boots | Walk up 1-block heights without jumping |
+| Veil | I | Helmet | Mobs detect at 25% of their base follow range, nametag hidden to other players |
+| Last Stand | III | Chestplate | Below 20% HP, -10% damage taken per level |
+| Step-Up | I | Boots | Adds 0.4 to step height (0.6 → 1.0), letting you walk up full blocks without jumping. Disabled while sneaking. |
 | Venom | II | Sword/Spear | Apply Poison on hit |
 | Curse of Fragility | I | Any | Double durability damage, +1 slot |
 | Curse of Hunger | I | Armor | +30% hunger per piece, +1 slot |
@@ -102,6 +102,10 @@
 | Curse of Hunger | Rotten Flesh |
 | Curse of Binding | Chain |
 | Curse of Vanishing | Phantom Membrane |
+
+## Enchanted Book Display
+
+Enchanted books display as **"<Enchantment> Book"** in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip. This makes browsing stacks of enchanted books much faster.
 
 ## Book Sources by Structure
 

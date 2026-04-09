@@ -7,7 +7,9 @@ Six custom advancements integrated into vanilla advancement tabs.
 | Advancement | Trigger | Parent |
 |---|---|---|
 | Page Turner | Pick up an enchanted book | Adventure root |
-| Forbidden Knowledge | Find a book from an endgame structure | Page Turner |
+| Forbidden Knowledge | Place an endgame enchanted book in a chiseled bookshelf | Page Turner |
+
+Endgame enchantments that trigger Forbidden Knowledge: Veil, Swift Sneak, Curse of Binding, Wind Burst, Breach, Lunge, Last Stand, Mending.
 
 ## Story Tab
 
@@ -21,4 +23,4 @@ Six custom advancements integrated into vanilla advancement tabs.
 |---|---|---|
 | Hammer Time | Apply any smithing upgrade | Upgrade Tools |
 | Jack of All Trades | Apply all 4 template types (Honing, Warding, Tempering, Grinding) | Hammer Time |
-| Walking Fortress (challenge) | Equip full armor set with Warding V | Jack of All Trades |
+| Walking Fortress (challenge) | Equip a full armor set with Warding V on every piece | Jack of All Trades |
