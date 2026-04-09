@@ -47,11 +47,11 @@ The vanilla Stronghold Library has been remodeled into a starter enchanting room
 
 ![Catalogue UI with tooltip](images/catalogue-ui.png)
 
-Left side (2 slots): item on top, reagent on the bottom.
+Left side (3 slots): item on top, reagent beside it, result on the bottom.
 
-Right side (scrollable catalogue): each row shows the enchantment name and a level selector (I, II, III...). Hovering shows the reagent cost, XP cost, and slot cost.
+Right side (scrollable catalogue): each row shows the enchantment name and a level selector (I, II, III...). Hovering shows the reagent cost, XP cost, and slot cost. Unaffordable rows and level buttons appear dimmed and are not clickable.
 
-Bottom (visual slot bar): pips show used, pending, and free slots. Scales to fit any slot count.
+Bottom (visual slot bar): pips show used, pending, and free slots. Grindstone penalties appear as dark red broken pips at the end. Scales to fit any slot count.
 
 ## Cost
 
