@@ -6,7 +6,7 @@ XP is consumed by four systems. Mending still converts XP orbs into durability, 
 |---|---|---|
 | [[Enchanting Table]] | 2-10 levels | 2 (level I), 4 (II), 7 (III), 10 (IV+). Mending: 8. |
 | [[Smithing Table]] | 1-12 levels | 1 (Copper), 3 (Iron), 5 (Gold), 8 (Diamond), 12 (Netherite) |
-| [[Anvil and Grindstone|Anvil]] (slot restoration) | 2-10 levels | Depends on item material (see [[Anvil and Grindstone]]) |
+| [[Anvil and Grindstone]] (slot restoration) | 2-10 levels | Depends on item material |
 | Mending | Passive | XP orbs repair equipped items instead of filling the XP bar |
 
 ## Tension

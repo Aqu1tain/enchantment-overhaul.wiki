@@ -28,6 +28,6 @@ The system is enabled by default. Disable with:
 When a mob spawns with equipment, the game rolls independently for enchantment and upgrade:
 
 1. Enchantment roll: if the roll passes, one random equipped slot is chosen. The item in the slot receives a random compatible enchantment via the vanilla mob equipment provider.
-2. Upgrade roll: if the roll passes, one random equipped slot is chosen. A compatible [[Smithing Table|smithing upgrade]] type is picked at random and applied at level 1.
+2. Upgrade roll: if the roll passes, one random equipped slot is chosen. A compatible [[Smithing Table]] upgrade type is picked at random and applied at level 1.
 
 Both rolls target the same slot pool, so a single piece of gear will sometimes be both enchanted and upgraded.
