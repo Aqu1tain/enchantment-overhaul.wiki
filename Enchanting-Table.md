@@ -81,3 +81,5 @@ Curses cost 0 slots and grant +1 bonus slot instead. This is the primary way to 
 ## Grindstone
 
 Removes all enchantments but permanently reduces max slots by 1. Lost slots appear as dark red "broken" pips at the end of the slot bar. The anvil restores lost slots using the matching repair material (see [[Anvil and Grindstone]]).
+
+![Slot bar showing broken red pip from grindstone penalty](images/slot-bar-penalty.png)

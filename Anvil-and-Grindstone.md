@@ -18,6 +18,8 @@ The anvil is a maintenance station. Enchantment combining has been removed. Book
 
 After a grindstone removes enchantments and applies a -1 slot penalty, the anvil restores the lost slot. Place the item in the left slot and the matching repair material in the right slot.
 
+![Anvil restoring a grindstone penalty on a Diamond Sword](images/anvil-restore.png)
+
 Repair Materials:
 
 | Item Material | Repair Material |
