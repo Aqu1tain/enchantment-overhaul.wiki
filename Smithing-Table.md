@@ -22,6 +22,11 @@ You duplicate templates via shaped crafting. Each uses the same shape (8 copper 
 | Tempering | Obsidian |
 | Grinding | Stone |
 
+![Honing template duplication](images/duplication-honing.png)
+![Warding template duplication](images/duplication-warding.png)
+![Tempering template duplication](images/duplication-tempering.png)
+![Grinding template duplication](images/duplication-grinding.png)
+
 ## Levels and XP Cost by Material
 
 | Material | Level | XP Cost |
