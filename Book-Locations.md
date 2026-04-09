@@ -63,3 +63,5 @@ These 8 enchantments (Veil, Swift Sneak, Curse of Binding, Wind Burst, Breach, L
 | Weaponsmith | Step-Up |
 
 Villager-sold books are limited to common enchantments. Rare and endgame books are found only through exploration.
+
+![Buying a Knockback Book from a librarian](images/villager-trade.png)
