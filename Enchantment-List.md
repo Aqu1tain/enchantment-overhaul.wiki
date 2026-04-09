@@ -1,4 +1,4 @@
-# Enchantments
+# Enchantment List
 
 ## Vanilla Enchantments Kept (21)
 
@@ -39,30 +39,34 @@
 |---|---|---|---|
 | Veil | I | Helmet | Mobs detect at 25% of their base follow range, nametag hidden to other players |
 | Last Stand | III | Chestplate | Below 20% HP, -10% damage taken per level |
-| Step-Up | I | Boots | Adds 0.4 to step height (0.6 → 1.0), letting you walk up full blocks without jumping. Disabled while sneaking. |
+| Step-Up | I | Boots | Adds 0.4 to step height (0.6 → 1.0), walk up full blocks without jumping. Disabled while sneaking. |
 | Venom | II | Sword/Spear | Apply Poison on hit |
 | Curse of Fragility | I | Any | Double durability damage, +1 slot |
 | Curse of Hunger | I | Armor | +30% hunger per piece, +1 slot |
 
 ## Disabled Enchantments (13)
 
+These are replaced by the [[Smithing Table]] or [[Innate Material Properties]] systems and cannot be applied.
+
 | Enchantment | Replaced By |
 |---|---|
-| Protection | Smithing (Warding) |
-| Fire Protection | Innate (Copper/Netherite) |
-| Blast Protection | Innate (Diamond) |
-| Projectile Protection | Innate (Iron/Chainmail) |
-| Sharpness | Smithing (Honing) |
-| Power | Smithing (Honing) |
-| Density | Smithing (Honing) |
-| Impaling | Smithing (Honing) |
+| Protection | Smithing ([[Smithing Table|Warding]]) |
+| Fire Protection | Innate ([[Innate Material Properties|Copper/Netherite]]) |
+| Blast Protection | Innate ([[Innate Material Properties|Diamond]]) |
+| Projectile Protection | Innate ([[Innate Material Properties|Iron/Chainmail]]) |
+| Sharpness | Smithing ([[Smithing Table|Honing]]) |
+| Power | Smithing ([[Smithing Table|Honing]]) |
+| Density | Smithing ([[Smithing Table|Honing]]) |
+| Impaling | Smithing ([[Smithing Table|Honing]]) |
 | Smite | Removed |
 | Bane of Arthropods | Removed |
-| Unbreaking | Smithing (Tempering) |
-| Efficiency | Smithing (Grinding) |
+| Unbreaking | Smithing ([[Smithing Table|Tempering]]) |
+| Efficiency | Smithing ([[Smithing Table|Grinding]]) |
 | Punch | Removed |
 
 ## Reagent Table
+
+Each enchantment requires a specific reagent item in the [[Enchanting Table]] alongside XP. Base cost is 2 reagents per level, reduced up to 50% by surrounding normal bookshelves.
 
 | Enchantment | Reagent |
 |---|---|
@@ -105,62 +109,4 @@
 
 ## Enchanted Book Display
 
-Enchanted books display as **"<Enchantment> Book"** in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip. This makes browsing stacks of enchanted books much faster.
-
-## Book Sources by Structure
-
-### Easy
-
-| Structure | Enchantments |
-|---|---|
-| Village Temple | Feather Falling, Step-Up, Knockback |
-| Village Weaponsmith | Knockback |
-| Village Armorer | Feather Falling |
-| Village Toolsmith | Step-Up |
-| Village Fisher | Luck of the Sea, Lure |
-| Village Houses | Feather Falling, Knockback, Step-Up |
-| Igloo | Frost Walker |
-| Shipwreck (treasure) | Luck of the Sea, Lure |
-| Shipwreck (supply) | Luck of the Sea |
-
-### Medium
-
-| Structure | Enchantments |
-|---|---|
-| Simple Dungeon | Knockback, Thorns |
-| Ruined Portal | Curse of Fragility, Vanishing Curse |
-| Underwater Ruin (small) | Aqua Affinity, Respiration |
-| Desert Temple | Channeling, Curse of Fragility, Fire Aspect |
-| Jungle Temple | Thorns, Vanishing Curse, Looting, Curse of Hunger |
-| Ocean Ruins (big) | Depth Strider, Aqua Affinity, Respiration, Riptide, Loyalty |
-| Mineshaft | Silk Touch, Fortune |
-| Pillager Outpost | Multishot, Piercing, Quick Charge, Sweeping Edge |
-
-### Hard
-
-| Structure | Enchantments |
-|---|---|
-| Buried Treasure | Riptide, Loyalty, Depth Strider |
-| Nether Fortress | Fire Aspect, Flame, Venom, Looting |
-| Woodland Mansion | Sweeping Edge, Looting, Curse of Hunger, Silk Touch, Thorns |
-| Bastion (all variants) | Soul Speed |
-| Stronghold Library | Infinity, Fortune |
-| Stronghold Corridor | Fortune |
-| Stronghold Crossing | Infinity |
-
-### Endgame
-
-| Structure | Enchantments |
-|---|---|
-| Ancient City | Veil, Swift Sneak, Curse of Binding |
-| Trial Chambers (rare) | Wind Burst, Breach, Lunge, Last Stand |
-| Trial Chambers (ominous rare) | Wind Burst, Breach, Lunge, Last Stand |
-| End City | Mending |
-
-## Villager Trades
-
-| Villager | Books |
-|---|---|
-| Librarian | Feather Falling, Knockback |
-| Cleric | Frost Walker, Luck of the Sea |
-| Weaponsmith | Step-Up |
+Enchanted books display as **"<Enchantment> Book"** in light purple (e.g., "Flame Book", "Sharpness V Book"). Cursed books show in red. The original "Enchanted Book" label appears as a gray italic subtitle in the tooltip.
