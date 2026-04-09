@@ -46,3 +46,5 @@ Any material higher than the current level works. An item at level III goes dire
 ## Visual Changes
 
 Warding and Tempering upgrades on armor are visible as overlays on the 3D model, tinted to match the armor material. Both overlays stack together and are compatible with vanilla cosmetic trims.
+
+![Iron armor with Warding and Tempering overlays](images/armor-overlays.png)
