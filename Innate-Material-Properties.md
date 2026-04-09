@@ -15,6 +15,10 @@ Specialized protections are intrinsic properties of armor materials, not enchant
 
 Leather has no innate resistance.
 
+## Netherite
+
+Netherite armor shares its fire resistance with Copper. On top of the innate 5% per piece damage reduction, Netherite keeps its vanilla properties: items do not burn in lava, and the knockback resistance bonus remains. A full Netherite set gives 20% fire damage reduction from the innate system plus the best base armor value in the game. Netherite is the only material combining high defense with an innate resistance.
+
 ## Stacking Formula
 
 Each matching piece reduces incoming damage by 5%. The formula:
