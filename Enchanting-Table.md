@@ -33,6 +33,8 @@ Find enchanted books in structures, place them in chiseled bookshelves around th
 
 Chiseled bookshelves with books emit enchanting particles toward the table, showing the connection visually. Hovering on a slotted book in a chiseled bookshelf shows the enchantment name above the hotbar without breaking the shelf.
 
+![Bookshelf hover showing "Respiration Book"](images/bookshelf-hover.png)
+
 Normal bookshelves reduce reagent cost. The discount is linear: each bookshelf reduces the reagent cost by ~3.3%, up to 15 bookshelves for a 50% discount. Beyond 15 bookshelves there is no additional benefit.
 
 ## Stronghold Library
