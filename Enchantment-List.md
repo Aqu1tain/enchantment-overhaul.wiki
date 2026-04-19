@@ -1,9 +1,11 @@
 # Enchantment List
 
-## Vanilla Enchantments Kept (22)
+## Vanilla Enchantments Kept (24)
 
 | Enchantment | Max | Item | Effect |
 |---|---|---|---|
+| Curse of Binding | I | Armor | Cannot remove armor, +1 slot |
+| Curse of Vanishing | I | Any | Item disappears on death, +1 slot |
 | Fire Aspect | II | Sword/Spear | Ignite target |
 | Flame | I | Bow | Arrows ignite target |
 | Channeling | I | Trident | Summon lightning during storms |
